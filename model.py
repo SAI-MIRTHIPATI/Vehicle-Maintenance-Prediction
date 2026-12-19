@@ -9,20 +9,8 @@ from sklearn.metrics import accuracy_score
 
 dataset = pd.read_csv('vehicle_maintenance_dataset.csv')
 
-
-# print(dataset.duplicated().sum())
-# print(dataset.isnull().sum())
-
 dataset_clean = dataset.drop_duplicates()
 
-# print(round(dataset_clean['Average_Daily_Distance_KM'].mean(), 1))
-# print(round(dataset_clean['Last_Service_Days_Ago'].mean(), 1))
-# print(round(dataset_clean['Engine_Temperature_C'].median(), 1))
-# print(round(dataset_clean['Engine_Vibration_Level'].mean(), 1))
-# print(round(dataset_clean['Battery_Voltage'].mean(), 1))
-# print(round(dataset_clean['Oil_Pressure'].mean(), 1))
-# print(round(dataset_clean['Brake_Wear_Percentage'].mean(), 1))
-# print(round(dataset_clean['Tire_Pressure_PSI'].mean(), 1))
 
 dataset_clean['Average_Daily_Distance_KM'] = dataset_clean['Average_Daily_Distance_KM'].fillna(115.9)
 dataset_clean['Last_Service_Days_Ago'] = dataset_clean['Last_Service_Days_Ago'].fillna(188.0)
