@@ -35,7 +35,7 @@ dataset_clean['Tire_Pressure_PSI'] = dataset_clean['Tire_Pressure_PSI'].fillna(5
 
 # print(dataset_clean.isnull().sum())
 
-X = dataset_clean.drop(columns=['Vehicle_ID' ,"Manufacturer_Category",'Maintenance_Required'], axis=1)
+X = dataset_clean.drop(columns=['Vehicle_ID' ,"Manufacturer_Category",'Maintenance_Required'])
 y = dataset_clean['Maintenance_Required']
 
 
